@@ -36,7 +36,7 @@ th{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em
 tr:last-child td{border-bottom:0}
 .p{font-size:22px;font-weight:800}
 .mut{color:var(--mut);font-size:14px}
-.cta{text-align:center;padding:30px 0 12px}
+#ej[hidden]{display:none}.cta{text-align:center;padding:30px 0 12px}
 footer{padding:26px 0 40px;color:var(--mut);font-size:13px}
 a{color:var(--acc)}
 </style>
@@ -50,6 +50,7 @@ a{color:var(--acc)}
 <a class="btn b2" href="muestra-MPRDP.pdf" download>Descargar muestra gratis</a>
 </div></header>
 
+<div id="ej" class="w" hidden style="padding-top:18px"><div class="card" style="border-color:var(--acc)">Este es el <b>ejemplar N.º <span id="ejn"></span></b> del libro. ¿Querés el tuyo? Mirá cómo abajo y escribime por WhatsApp.</div></div>
 <main class="w">
 <section>
 <h2>Para quién es</h2>
@@ -107,5 +108,8 @@ a{color:var(--acc)}
 <p>Los problemas son originales y no forman parte de ningún material oficial del colegio.</p>
 </footer>
 </main>
+<script>
+try{var e=new URLSearchParams(location.search).get("e");if(e&&/^\d{1,6}$/.test(e)){document.getElementById("ejn").textContent=e;document.getElementById("ej").hidden=false}}catch(x){}
+</script>
 </body>
 </html>
