@@ -50,7 +50,7 @@ a{color:var(--acc)}
 <a class="btn b2" href="muestra-MPRDP.pdf" download>Descargar muestra gratis</a>
 </div></header>
 
-<div id="ej" class="w" hidden style="padding-top:18px"><div class="card" style="border-color:var(--acc)">Este es el <b>ejemplar N.º <span id="ejn"></span></b> del libro. ¿Querés el tuyo? Mirá cómo abajo y escribime por WhatsApp.</div></div>
+<div id="ej" class="w" hidden style="padding-top:18px"><div class="card" style="border-color:var(--acc)">Este es el <b>ejemplar <span id="ejn"></span></b> del libro. ¿Querés el tuyo? Mirá cómo abajo y escribime por WhatsApp.</div></div>
 <main class="w">
 <section>
 <h2>Para quién es</h2>
@@ -109,7 +109,7 @@ a{color:var(--acc)}
 </footer>
 </main>
 <script>
-try{var e=new URLSearchParams(location.search).get("e");if(e&&/^\d{1,6}$/.test(e)){document.getElementById("ejn").textContent=e;document.getElementById("ej").hidden=false}}catch(x){}
+try{var e=new URLSearchParams(location.search).get("e");if(e&&/^[A-Za-z0-9]{8}$/.test(e)){e=e.toUpperCase();document.getElementById("ejn").textContent=e.slice(0,4)+" · "+e.slice(4);document.getElementById("ej").hidden=false}}catch(x){}
 </script>
 </body>
 </html>
